@@ -1,0 +1,3 @@
+__pycache__/
+*.py[cod]
+etf_data_cache/
